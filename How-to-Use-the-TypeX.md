@@ -142,7 +142,7 @@ Now, you are ready to start typesetting.
 
 Before finishing, let's look at the application preferences.
 
-### Configuring the Application
+## Configuring the Application
 
 Go to the menu bar, click "File," and then "Preference."
 
