@@ -176,7 +176,3 @@ Each one has two entries: "default font" and "font size."
 The colors at the end are not relevant, so figure it out on your own.
 
 We finished the guide. If you have any questions or suggestions, feel free to create an issue.
-
-Watch the video to understand how I am doing the typeset, as explaining all the details would take time, and unfortunately, I don't have that time.
-
-https://github.com/XandeKK/TypeX/assets/80427458/b128a2cd-126b-4997-9ccc-860538461385
