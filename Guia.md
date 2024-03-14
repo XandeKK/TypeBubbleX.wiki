@@ -170,7 +170,7 @@ Lá você encontrará as páginas que foram salvas.
 
 Isso é tudo.
 
-Na verdade, tem mais uma coisa. Se seu diretório tiver o `text.txt`, ele vai aparecer em uma lista abaixo da entrada de texto, ali você pode clicar nele para preencher a caixa ou então pressionar ``Ctrl + Barra de espaço`, veja o vídeo abaixo.
+Na verdade, tem mais uma coisa. Se seu diretório tiver o `text.txt`, ele vai aparecer em uma lista abaixo da entrada de texto, ali você pode clicar nele para preencher a caixa ou então pressionar `Ctrl + Barra de espaço`, veja o vídeo abaixo.
 
 https://github.com/XandeKK/TypeX/assets/80427458/a49323de-f6f1-434b-9956-8037936f21da
 
